@@ -1,15 +1,25 @@
 # Rian Cahyadi — Portfolio
 
-Responsive static portfolio built with HTML, CSS, and vanilla JavaScript.
+Responsive portfolio website with two PDF-only resume downloads.
 
 ## Files
-- index.html — portfolio content
-- styles.css — responsive visual system
-- script.js — mobile navigation and product filters
-- assets/ — approved PDF resumes (to be uploaded)
+- index.html — portfolio homepage
+- styles.css — responsive styling
+- script.js — navigation and product filters
+- resume.js — generates the selected PDF resume in the visitor's browser
+- .github/workflows/pages.yml — GitHub Pages deployment workflow
 
-## Publishing
-This repository is public. To publish with GitHub Pages, open Settings → Pages, choose Deploy from a branch, select main and / (root), then Save. The site will appear at https://riancyd-glitch.github.io/rian-cahyadi-portfolio/ after Pages finishes building.
+## Enable GitHub Pages (one-time owner action)
+1. Open https://github.com/riancyd-glitch/rian-cahyadi-portfolio/settings/pages
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Save if prompted. The workflow will deploy on the next push or manual workflow run.
+4. Open the Actions tab and wait for **Deploy portfolio to GitHub Pages** to complete.
 
-## Owner review
-Verify role dates, achievements, contact details, product status, and case-study wording before sharing with recruiters. Do not claim unfinished product features as live capabilities. Add the two approved CV PDFs in assets/ before activating their download links.
+Expected website address:
+https://riancyd-glitch.github.io/rian-cahyadi-portfolio/
+
+## Resume downloads
+The two buttons in the Resume section generate and download PDF files in the visitor's browser. No Word/DOCX download is offered.
+
+## Owner review before sharing
+Please verify dates, achievements, contact details, product statuses, and project descriptions. The website distinguishes three products in routine use from eight still in development. Do not present development-stage features as live capabilities.
